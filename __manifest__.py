@@ -1,6 +1,6 @@
 {
     "name": "Document Number Regularization",
-    "version": "19.0.1.0.12",
+    "version": "20.0.1.0.0",
     "author": "Ganemo",
     "maintainer": "Ganemo",
     "website": "https://www.ganemo.co",
